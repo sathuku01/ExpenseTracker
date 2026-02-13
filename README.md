@@ -129,13 +129,6 @@ Use SQLite for more robust storage
 
 Add CLI flags or a REST API interface
 
-Summary of Key Lessons
-Concept	What Happens	Why It Matters	What If Ignored
-Exported Fields	JSON can access them	Only exported fields can be marshaled	JSON would be empty
-JSON Tags	Control key names	Follow JSON conventions	Keys like "Name" instead of "name"
-Pointers	Allows modification of original slice	Updates are reflected in main()	Changes affect only a copy
-Zero-Based Indexing	i+1 for display	User-friendly numbering	Users see 0-based list → confusion
-File Persistence	Data saved between runs	Prevents data loss	Expenses lost on exit
 How to Run
 go run main.go
 
